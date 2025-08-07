@@ -1,0 +1,31 @@
+{
+  "collectionName": "components_components_navigations",
+  "info": {
+    "displayName": "navigation",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "logo": {
+      "type": "component",
+      "repeatable": false,
+      "component": "components.image"
+    },
+    "navigation_link": {
+      "type": "component",
+      "repeatable": true,
+      "component": "components.link"
+    },
+    "sticky": {
+      "type": "boolean"
+    },
+    "outline": {
+      "type": "enumeration",
+      "enum": [
+        "Left",
+        "Center",
+        "Right"
+      ]
+    }
+  }
+}

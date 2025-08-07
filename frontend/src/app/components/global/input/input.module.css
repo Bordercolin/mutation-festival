@@ -1,0 +1,15 @@
+.inputContainer {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.input {
+  padding:3px 10px;
+  border-radius: var(--border-radius);
+  color: black;
+  height: 2.5rem;
+}
+.input:focus {
+  outline: none;
+}

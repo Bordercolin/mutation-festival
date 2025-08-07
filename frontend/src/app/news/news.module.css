@@ -1,0 +1,42 @@
+.news_page {
+  padding: 0 5rem;
+}
+
+.imageContainer {
+  width: 40%;
+  min-width: 450px;
+  position: relative;
+  aspect-ratio: 16 / 9; 
+}
+
+.cardContainer {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  background-color: #1a1a1a;
+  flex-direction: row; 
+}
+
+.textContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+}
+
+
+@media (max-width: 768px) {
+  .cardContainer {
+    flex-direction: column; 
+    align-items: center; 
+  }
+
+  .imageContainer {
+    width: 100%; 
+    min-width: unset;
+  }
+
+  .textContainer {
+    width: 100%; 
+  }
+}

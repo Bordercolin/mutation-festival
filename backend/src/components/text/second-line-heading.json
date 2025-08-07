@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_text_second_line_headings",
+  "info": {
+    "displayName": "secondLineHeading",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "componentName": {
+      "type": "string"
+    }
+  }
+}

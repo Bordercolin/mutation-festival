@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_components_inputs",
+  "info": {
+    "displayName": "input",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string"
+    },
+    "placeholder": {
+      "type": "string"
+    },
+    "buttonText": {
+      "type": "string"
+    },
+    "buttonInInput": {
+      "type": "boolean",
+      "default": false
+    }
+  }
+}

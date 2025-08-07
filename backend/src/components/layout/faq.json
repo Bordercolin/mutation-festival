@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_layout_faqs",
+  "info": {
+    "displayName": "Faq"
+  },
+  "options": {},
+  "attributes": {
+    "Title": {
+      "type": "string"
+    },
+    "Answer": {
+      "type": "text"
+    },
+    "IsOpen": {
+      "type": "boolean",
+      "default": false
+    }
+  }
+}

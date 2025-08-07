@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_text_heading_location_lines",
+  "info": {
+    "displayName": "HeadingLocationLine",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string"
+    },
+    "componentName": {
+      "type": "string"
+    }
+  }
+}

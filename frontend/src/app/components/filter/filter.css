@@ -1,0 +1,28 @@
+/* Filters Container */
+.filters {
+  display: grid;
+  grid-template-columns: 1fr; /* Single column for mobile */
+  gap: 1rem; /* Space between the inputs */
+  margin-bottom: 1.5rem; /* Space below the filter section */
+}
+
+@media (min-width: 640px) {
+  .filters {
+    grid-template-columns: repeat(2, 1fr); /* Two columns for small screens */
+  }
+}
+
+@media (min-width: 768px) {
+  .filters {
+    grid-template-columns: repeat(
+      3,
+      1fr
+    ); /* Three columns for medium screens */
+  }
+}
+
+/* Reuse styles from FormInput for consistent input styling */
+.filters .form-input,
+.filters .form-select {
+  width: 100%;
+}

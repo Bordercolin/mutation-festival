@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_style_outlines",
+  "info": {
+    "displayName": "outline",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "section_outline": {
+      "type": "enumeration",
+      "enum": [
+        "left",
+        "right",
+        "center"
+      ],
+      "default": "left"
+    }
+  }
+}

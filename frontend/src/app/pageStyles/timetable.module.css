@@ -1,0 +1,72 @@
+.timeHeader {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 10px;
+  height: 50px;
+  background-color: var(--button-background-secondary);
+  border-top: 1px solid black;
+  position: sticky;
+  left: 0;
+}
+
+.locationHeader {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 10px;
+  height: 50px;
+  background-color: var(--button-background-secondary);
+  border-top: 1px solid black;
+  position: sticky;
+  top: 0;
+}
+
+.dateButtons {
+  display: flex;
+  gap: 2rem;
+}
+
+.dateButton {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  border-bottom: 2px solid transparent; 
+  transition: border-color 0.3s ease;
+}
+
+.dateButton:hover {
+  border-bottom: 2px solid var(--button-background-primary); 
+}
+
+.dateButton.active {
+  border-bottom: 2px solid var(--button-background-primary);
+  font-weight: bold;
+}
+
+.timetable-grid {
+  position: relative; /* Ensure stacking context for child elements */
+}
+
+.event {
+  background-color: var(--button-background-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid black;
+}
+
+@media (min-width: 768px) {
+  .event {
+    font-size: 0.875rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .event {
+    font-size: 1rem;
+  }
+}

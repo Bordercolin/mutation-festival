@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_section_one_item_sections",
+  "info": {
+    "displayName": "OneItemSection",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "CTA": {
+      "type": "component",
+      "repeatable": false,
+      "component": "components.cta"
+    },
+    "type": {
+      "type": "enumeration",
+      "enum": [
+        "image_right",
+        "image_left"
+      ]
+    },
+    "news_image": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::news-item.news-item"
+    },
+    "program_image": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::program.program"
+    }
+  }
+}

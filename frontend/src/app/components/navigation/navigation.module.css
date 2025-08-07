@@ -1,0 +1,105 @@
+.navContainer {
+  padding: var(--padding-lg);
+  background-color: black;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+
+.linksContainer {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+  align-content: flex-end;
+}
+
+.linksContainer.middle {
+  margin: 0 auto;
+}
+
+.linksContainer.rightOfButton {
+  margin-left: auto;
+  margin-right: 1rem;
+}
+
+.linksContainer.rightOfLogo {
+  margin-right: auto;
+  margin-left: 1rem;
+}
+
+.mobile_nav_container {
+  position: fixed;
+  display: none;
+  width: 100vw;
+  height: 100vh;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: black;
+  z-index: 3;
+}
+
+.mobile_links_container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  height: 100%;
+}
+
+.close {
+  position: absolute;
+  top: 3rem;
+  right: 3rem;
+}
+.close:hover {
+  cursor: pointer;
+}
+
+.hamburger {
+  display: none;
+}
+.hamburger:hover {
+  cursor: pointer;
+}
+.home {
+  display: none;
+}
+
+.allLinks a:hover {
+  color: var(--primary-color);
+  text-decoration: underline;
+}
+
+.mobile_nav_container.mobile_nav_visible {
+  display: block;
+}
+@media screen and (max-width: 767px) {
+  .logo {
+    display: none;
+  }
+
+  .allLinks {
+    display: none;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .home {
+    order: 0;
+    display: block;
+  }
+
+  .authLinksContainer {
+    order: 2;
+  }
+}

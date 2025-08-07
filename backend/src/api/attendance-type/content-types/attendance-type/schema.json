@@ -1,0 +1,25 @@
+{
+  "kind": "collectionType",
+  "collectionName": "attendance_types",
+  "info": {
+    "singularName": "attendance-type",
+    "pluralName": "attendance-types",
+    "displayName": "attendance_type",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "programs": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::program.program",
+      "mappedBy": "attendance_type"
+    }
+  }
+}

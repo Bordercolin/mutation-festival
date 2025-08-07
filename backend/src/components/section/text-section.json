@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_section_text_sections",
+  "info": {
+    "displayName": "textSection"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "content": {
+      "type": "text"
+    },
+    "outline": {
+      "type": "component",
+      "repeatable": false,
+      "component": "style.outline"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "collectionName": "components_layout_navigations",
+  "info": {
+    "displayName": "header",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "navigation_link": {
+      "displayName": "Link",
+      "type": "component",
+      "repeatable": true,
+      "component": "components.link"
+    },
+    "sticky": {
+      "type": "boolean",
+      "default": false
+    },
+    "outline": {
+      "type": "enumeration",
+      "enum": [
+        "left",
+        "right",
+        "center"
+      ]
+    }
+  }
+}

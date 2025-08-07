@@ -1,0 +1,5 @@
+.button {
+  background-color: var(--primary-color);
+  padding: var(--padding-md);
+  border-radius: 15pt;
+}

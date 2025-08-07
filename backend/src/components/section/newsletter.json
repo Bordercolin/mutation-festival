@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_section_newsletters",
+  "info": {
+    "displayName": "newsletter",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "content": {
+      "type": "text"
+    },
+    "newsletter_cta": {
+      "type": "component",
+      "repeatable": false,
+      "component": "components.cta"
+    },
+    "buttonInInput": {
+      "type": "boolean",
+      "default": false
+    }
+  }
+}

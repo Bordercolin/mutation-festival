@@ -1,0 +1,47 @@
+{
+  "collectionName": "components_layout_cards",
+  "info": {
+    "displayName": "Card",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "Image": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "Title": {
+      "type": "string"
+    },
+    "Tag": {
+      "type": "string"
+    },
+    "Url": {
+      "type": "string"
+    },
+    "Date": {
+      "type": "date"
+    },
+    "Start": {
+      "type": "time"
+    },
+    "End": {
+      "type": "time"
+    },
+    "Location": {
+      "type": "string"
+    },
+    "button": {
+      "type": "component",
+      "repeatable": false,
+      "component": "components.button"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_components_ctas",
+  "info": {
+    "displayName": "CTA",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "type": {
+      "type": "enumeration",
+      "enum": [
+        "primary",
+        "secondary",
+        "tertiary"
+      ]
+    },
+    "path": {
+      "type": "string"
+    },
+    "openNewPage": {
+      "type": "boolean",
+      "default": false
+    }
+  }
+}

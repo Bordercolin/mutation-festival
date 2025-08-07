@@ -1,0 +1,47 @@
+.date-navigation {
+  display: flex;
+  gap: 1.5rem; /* Space between items */
+  margin-bottom: 1rem;
+  align-items: center;
+  border-bottom: 1px solid white; /* Bottom line for structure */
+  padding: 0.5rem 0; /* Add padding for touch-friendly design */
+  overflow-x: auto; /* Enable horizontal scrolling on small screens */
+  scroll-snap-type: x mandatory; /* Snap scrolling for a smooth UX */
+}
+
+.date-navigation a {
+  text-decoration: none; /* Remove underline */
+  color: white; /* Default text color */
+  font-weight: 500; /* Medium font weight */
+  font-size: 1rem; /* Standard size */
+  padding: 0.5rem 1rem; /* Add padding for clickable area */
+  border-radius: 20px; /* Pill-shaped background */
+  background-color: transparent; /* No background by default */
+  white-space: nowrap; /* Prevent text wrapping */
+  scroll-snap-align: center; /* Snap each link to center */
+  transition: all 0.3s ease; /* Smooth transition for hover/active states */
+}
+
+.date-navigation a.active {
+  background-color: #ff00ff; /* Vibrant pink background for active link */
+  color: black; /* Dark text for contrast */
+  font-weight: bold; /* Make active text bold */
+}
+
+.date-navigation a:hover {
+  background-color: #ff00ff; /* Highlight on hover */
+  color: black;
+}
+
+@media (max-width: 768px) {
+  .date-navigation {
+    border-bottom: none; /* Remove bottom border on mobile */
+    gap: 1rem; /* Reduce gap between links */
+    padding: 0.5rem; /* Adjust padding */
+  }
+
+  .date-navigation a {
+    font-size: 0.9rem; /* Slightly smaller font for mobile */
+    padding: 0.4rem 0.8rem; /* Adjust padding for smaller links */
+  }
+}

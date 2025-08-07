@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_text_descriptions",
+  "info": {
+    "displayName": "description",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "description": {
+      "type": "text"
+    },
+    "componentName": {
+      "type": "string"
+    }
+  }
+}

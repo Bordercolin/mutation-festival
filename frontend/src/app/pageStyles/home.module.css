@@ -1,0 +1,16 @@
+.slider {
+  position: relative;
+  width: 100%; /* Adjust width as needed */
+  overflow: hidden;
+  background-color: red;
+}
+
+.programsSection {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 32px;
+  
+}

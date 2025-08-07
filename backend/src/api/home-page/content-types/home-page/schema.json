@@ -1,0 +1,37 @@
+{
+  "kind": "singleType",
+  "collectionName": "home_pages",
+  "info": {
+    "singularName": "home-page",
+    "pluralName": "home-pages",
+    "displayName": "Home page",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "hero": {
+      "type": "dynamiczone",
+      "components": [
+        "text.heading",
+        "text.description",
+        "components.image",
+        "style.outline",
+        "text.second-line-heading",
+        "components.cta",
+        "text.heading-location-line"
+      ]
+    },
+    "About_us": {
+      "type": "dynamiczone",
+      "components": [
+        "section.multiple-programs-section",
+        "section.text-section",
+        "section.one-item-section",
+        "section.newsletter"
+      ]
+    }
+  }
+}

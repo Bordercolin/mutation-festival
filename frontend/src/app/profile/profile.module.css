@@ -1,0 +1,19 @@
+.profileContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 50%;
+  margin: 0 auto;
+  margin-top: 50px;
+}
+.profileActions {
+  display: flex;
+  gap: 1rem;
+  margin-block: 2rem;
+  align-items: center;
+}
+
+.formContainer {
+  width: 100%;
+}
